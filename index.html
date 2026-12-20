@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>夜市猫</title>
+    <meta name="description" content="竖屏夜市跑酷：左右换道，跳过障碍，一路吃下去。" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐱</text></svg>" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="brand">
+        <p class="brand-kicker">Night Market Cat</p>
+        <h1>夜市猫</h1>
+      </header>
+
+      <div id="stage" class="stage">
+        <div id="hud" class="hud is-hidden">
+          <div class="hud-top">
+            <p id="run-stats" class="run-stats">0 米 · 0 口</p>
+              <div id="hp" class="hp" aria-label="命">
+                <span>命</span>
+                <div class="hp-track"><i id="hp-fill"></i></div>
+                <b id="hp-num">100</b>
+              </div>
+          </div>
+          <p id="coach" class="coach">点左右换道，点中间或空格跳</p>
+        </div>
+
+        <div id="overlay" class="overlay">
+          <p class="overlay-kicker">像素夜市</p>
+          <h2 id="overlay-title">夜市猫</h2>
+          <p id="overlay-body" class="overlay-body">撞障碍掉血，血条清零就结束</p>
+          <p id="overlay-hint" class="overlay-hint">点一下开始</p>
+        </div>
+      </div>
+
+      <p class="legend">点左/右换道<span></span>空格跳过车子<span></span>血条清零就结束</p>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
